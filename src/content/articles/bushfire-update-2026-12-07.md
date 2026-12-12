@@ -1,15 +1,15 @@
 ---
 title: "Bushfire update: week of 7 December 2026"
-description: "Current bushfires across Australia as at 11 December 2026: 165 incidents listed by state fire services, with 0 at Emergency Warning and 0 at Watch and Act."
+description: "Current bushfires across Australia as at 12 December 2026: 143 incidents listed by state fire services, with 0 at Emergency Warning and 0 at Watch and Act."
 date: 2026-12-07
-updated: 2026-12-11T04:45:19.126Z
+updated: 2026-12-12T11:50:32.534Z
 category: "Bushfire updates"
 draft: false
 ---
 
-As at Friday 11 December 2026 at 3:45 pm AEDT, state fire services were listing **165 bushfire and grass fire incidents** across New South Wales, Queensland, Victoria, Western Australia and Australian Capital Territory.
+As at Saturday 12 December 2026 at 10:50 pm AEDT, state fire services were listing **143 bushfire and grass fire incidents** across New South Wales, Queensland, Victoria, Western Australia and Australian Capital Territory.
 
-Of those, **0** were at Emergency Warning, **0** at Watch and Act and **13** at Advice.
+Of those, **0** were at Emergency Warning, **0** at Watch and Act and **24** at Advice.
 
 > This is an automated summary of public fire service data and can be out of date within minutes. It is not a warning service. In an emergency call Triple Zero (000), and always check your state fire service for current warnings.
 
@@ -17,67 +17,56 @@ See the [live current bushfires page](/bushfires/) for the latest list.
 
 ## New South Wales
 
-NSW Rural Fire Service was listing 15 incidents, including 13 at Advice.
+NSW Rural Fire Service was listing 29 incidents, including 21 at Advice.
 
 | Incident | Alert level | Status | Size |
 | --- | --- | --- | --- |
-| Mazamet Rd, Goulburn (Goulburn Mulwaree) | Advice | Being controlled | - |
-| Butts Lane, Dirnaseer (Junee) | Advice | Under control | - |
-| Tubbul Rd, Memagong (Hilltops) | Advice | Under control | 1 ha |
-| Putty Valley Rd, Putty (Singleton) | Advice | Being controlled | 17 ha |
-| Parkes Eugowra Rd, Parkes (Parkes) | Advice | Under control | 44 ha |
-| Jakes Way, Wilton (Wollondilly) | Advice | Being controlled | 86 ha |
-| Box Forest Fire (Uralla) | Advice | Being controlled | 335 ha |
-| Burindi Rd, Banoon (Tamworth) | Advice | Under control | 88 ha |
+| Jakes Way, Wilton (Wollondilly) | Advice | Under control | 87 ha |
+| Wedderburn Rd, St Helens Park (Campbelltown) | Advice | Being controlled | 901 ha |
+| Bullecourt Rd, Corowa (Federation) | Advice | Under control | 1 ha |
+| Burindi Rd, Banoon (Tamworth) | Advice | Under control | 174 ha |
+| Mitchell Hwy, Maryvale (Dubbo Regional) | Advice | Under control | 35 ha |
+| Bom Bom (Clarence Valley) | Advice | Being controlled | - |
+| Summerland Way, Whiporie (Richmond Valley) | Advice | Under control | 1 ha |
+| Pigna Barney Trl, Glen Ward (Mid-Coast) | Advice | Being controlled | 95 ha |
 
 Incidents at a warning level are shown. Source: [NSW Rural Fire Service](https://www.rfs.nsw.gov.au/fire-information/fires-near-me).
 
 ## Queensland
 
-Queensland Fire Department was listing 32 incidents, none at a warning level.
+Queensland Fire Department was listing 31 incidents, including 2 at Advice.
 
 | Incident | Alert level | Status | Size |
 | --- | --- | --- | --- |
-| Barcaldine to Aramac and surrounding areas | - | Smoke | - |
-| NETHERBY | - | Smoke may affect the area | - |
-| BAREE | - | Smoke may affect the area | - |
-| MOUNT COOLUM | - | Smoke may affect the area | - |
-| BLACKALL | - | Smoke may affect the area | - |
-| BARCALDINE | - | Smoke may affect the area | - |
-| MOUNT ISA | - | Smoke may affect the area | - |
-| BARCALDINE | - | Smoke may affect the area | - |
+| Mulligan Highway between Shiptons Flat Road and Mount Amos Road | Advice | Avoid Smoke | - |
+| Camooweal and Flora Downs Station | Advice | Avoid Smoke | - |
 
-The largest listed incidents are shown. Source: [Queensland Fire Department](https://www.fire.qld.gov.au/Current-Incidents).
+Incidents at a warning level are shown. Source: [Queensland Fire Department](https://www.fire.qld.gov.au/Current-Incidents).
 
 ## Victoria
 
-VicEmergency was listing 6 incidents, none at a warning level.
+VicEmergency was listing 10 incidents, including 1 at Advice.
 
 | Incident | Alert level | Status | Size |
 | --- | --- | --- | --- |
-| Wild Dog Ck - Lukies Road - Numurkah | - | Under Control | 49 ha |
-| Toolleen - Mcroberts Tk | - | Safe | 0.28 ha |
-| Mcintyre - Obriens Dr | - | Safe | 0.25 ha |
-| Barnadown - Rocky Crossing Road | - | Safe | 0.03 ha |
-| Golden Square - Thistle Street | - | Safe | 0.02 ha |
-| Hilda Dr | - | Not Yet Under Control | - |
+| Advice | Advice | Minor | - |
 
-The largest listed incidents are shown. Source: [VicEmergency](https://emergency.vic.gov.au/respond/).
+Incidents at a warning level are shown. Source: [VicEmergency](https://emergency.vic.gov.au/respond/).
 
 ## Western Australia
 
-Emergency WA was listing 112 incidents, none at a warning level.
+Emergency WA was listing 73 incidents, none at a warning level.
 
 | Incident | Alert level | Status | Size |
 | --- | --- | --- | --- |
-| Oakford (Shire Of Serpentine-Jarrahdale) | - | Monitoring | - |
-| Buraminya (Shire Of Esperance) | - | Monitoring | - |
-| Mardie (City Of Karratha) | - | On scene | - |
-| Marble Bar (Shire Of East Pilbara) | - | Monitoring | - |
-| Marble Bar (Shire Of East Pilbara) | - | Monitoring | - |
-| Telfer (Shire Of East Pilbara) | - | Monitoring | - |
-| Grass Patch (Shire Of Esperance) | - | Monitoring | - |
-| Dalyup (Shire Of Esperance) | - | Monitoring | - |
+| Kununurra (Shire Of Wyndham-East Kimberley) | - | Monitoring | - |
+| Ravensthorpe (Shire Of Ravensthorpe) | - | On scene | - |
+| Wattening (Shire Of Toodyay) | - | Monitoring | - |
+| Geegully Creek (Shire Of Derby/West Kimberley) | - | Monitoring | - |
+| Williams (Shire Of Williams) | - | Monitoring | - |
+| Kojonup (Shire Of Kojonup) | - | Monitoring | - |
+| Cunjardine (Shire Of Goomalling) | - | Monitoring | - |
+| Prince Regent River (Shire Of Wyndham-East Kimberley) | - | Monitoring | - |
 
 The largest listed incidents are shown. Source: [Emergency WA](https://www.emergency.wa.gov.au/).
 
@@ -87,18 +76,17 @@ ACT Emergency Services Agency was not listing any bushfire or grass fire inciden
 
 ## Satellite hotspots
 
-Satellites recorded **36,286 fire hotspot detections** across Australia in the 24 hours before this update. Hotspots are heat detections, not confirmed bushfires. One fire is usually detected many times, and the count includes planned burns and other heat sources. They are the only data shown here for states without an incident feed.
+Satellites recorded **32,541 fire hotspot detections** across Australia in the 24 hours before this update. Hotspots are heat detections, not confirmed bushfires. One fire is usually detected many times, and the count includes planned burns and other heat sources. They are the only data shown here for states without an incident feed.
 
 | State or territory | Hotspots in 24 hours |
 | --- | --- |
-| New South Wales | 1,722 |
-| Queensland | 11,355 |
-| Victoria | 19 |
-| Western Australia | 10,558 |
-| South Australia | 1,941 |
-| Australian Capital Territory | 2 |
-| Tasmania | 1,146 |
-| Northern Territory | 9,543 |
+| New South Wales | 364 |
+| Queensland | 14,766 |
+| Victoria | 21 |
+| Western Australia | 8,936 |
+| South Australia | 885 |
+| Tasmania | 76 |
+| Northern Territory | 7,493 |
 
 Source: [Digital Earth Australia Hotspots](https://hotspots.dea.ga.gov.au/), Geoscience Australia. Hotspot data is not real time and must not be used for safety decisions.
 
