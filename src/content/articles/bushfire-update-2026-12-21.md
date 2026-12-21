@@ -1,15 +1,15 @@
 ---
 title: "Bushfire update: week of 21 December 2026"
-description: "Current bushfires across Australia as at 21 December 2026: 85 incidents listed by state fire services, with 0 at Emergency Warning and 0 at Watch and Act."
+description: "Current bushfires across Australia as at 22 December 2026: 63 incidents listed by state fire services, with 0 at Emergency Warning and 0 at Watch and Act."
 date: 2026-12-21
-updated: 2026-12-20T20:01:22.771Z
+updated: 2026-12-21T19:56:35.387Z
 category: "Bushfire updates"
 draft: false
 ---
 
-As at Monday 21 December 2026 at 7:01 am AEDT, state fire services were listing **85 bushfire and grass fire incidents** across New South Wales, Queensland, Victoria, Western Australia and Australian Capital Territory.
+As at Tuesday 22 December 2026 at 6:56 am AEDT, state fire services were listing **63 bushfire and grass fire incidents** across New South Wales, Queensland, Victoria, Western Australia and Australian Capital Territory.
 
-Of those, **0** were at Emergency Warning, **0** at Watch and Act and **19** at Advice.
+Of those, **0** were at Emergency Warning, **0** at Watch and Act and **16** at Advice.
 
 > This is an automated summary of public fire service data and can be out of date within minutes. It is not a warning service. In an emergency call Triple Zero (000), and always check your state fire service for current warnings.
 
@@ -17,30 +17,35 @@ See the [live current bushfires page](/bushfires/) for the latest list.
 
 ## New South Wales
 
-NSW Rural Fire Service was listing 23 incidents, including 18 at Advice.
+NSW Rural Fire Service was listing 19 incidents, including 16 at Advice.
 
 | Incident | Alert level | Status | Size |
 | --- | --- | --- | --- |
-| Ironbark Ridge (Dubbo Regional) | Advice | Not yet controlled | 981 ha |
-| Coulsons Creek Rd, Merriwa (Upper Hunter) | Advice | Under control | - |
-| Walkers Lane, Lue (Mid-Western) | Advice | Under control | 67 ha |
-| Leggetts Dr, Pelaw Main (Cessnock) | Advice | Under control | - |
-| Little River Rd, Little River (Snowy Valleys) | Advice | Under control | 2 ha |
-| Rockview Rd, Thirldene (Tamworth) | Advice | Under control | 27 ha |
-| Wilbertroy Lane, Jemalong (Forbes) | Advice | Under control | 77 ha |
-| Gwydir Hwy, Collarenebri (Walgett) | Advice | Under control | - |
+| Tabbita Lane, Tabbita (Carrathool) | Advice | Under control | - |
+| Barigan Rd (Mid-Western) | Advice | Under control | 2 ha |
+| Walkers Lane, Lue (Mid-Western) | Advice | Under control | 36 ha |
+| Warrys Rd, Hill End (Bathurst) | Advice | Not yet controlled | 1 ha |
+| Ironbark Ridge (Dubbo Regional) | Advice | Being controlled | 1,342 ha |
+| Norman Lee Rd, Hampton (Lithgow) | Advice | Under control | - |
+| Goan Creek Rd, Ballimore (Dubbo Regional) | Advice | Under control | 420 ha |
+| Dolomite Rd, Dungeree (Mid-Western) | Advice | Being controlled | 98 ha |
 
 Incidents at a warning level are shown. Source: [NSW Rural Fire Service](https://www.rfs.nsw.gov.au/fire-information/fires-near-me).
 
 ## Queensland
 
-Queensland Fire Department was listing 12 incidents, including 1 at Advice.
+Queensland Fire Department was listing 6 incidents, none at a warning level.
 
 | Incident | Alert level | Status | Size |
 | --- | --- | --- | --- |
-| Mount St John, Burdell, Bohle and surrounding areas | Advice | Avoid Smoke | - |
+| STUART | - | Smoke may affect the area | - |
+| Baree, Moongan, Mount Morgan and surrounding areas | - | Smoke | - |
+| SPEEWAH | - | Smoke may affect the area | - |
+| TOWN COMMON | - | Smoke may affect the area | - |
+| MUTCHILBA | - | Smoke may affect the area | - |
+| BAREE | - | Smoke may affect the area | - |
 
-Incidents at a warning level are shown. Source: [Queensland Fire Department](https://www.fire.qld.gov.au/Current-Incidents).
+The largest listed incidents are shown. Source: [Queensland Fire Department](https://www.fire.qld.gov.au/Current-Incidents).
 
 ## Victoria
 
@@ -51,31 +56,47 @@ VicEmergency was listing 5 incidents, none at a warning level.
 | Rocklands - Cavendish- Glendinning Road | - | Under Control | 197.97 ha |
 | Wild Dog Ck - Lukies Road - Numurkah | - | Under Control | 49 ha |
 | Litchfield - Borung Highway | - | Under Control | 31 ha |
-| York Rd | - | Responding | - |
+| Fuel Break Rawson East - Fuel Break Rawson East | - | Under Control | 0.01 ha |
 | Rocklands | - | Under Control | - |
 
 The largest listed incidents are shown. Source: [VicEmergency](https://emergency.vic.gov.au/respond/).
 
 ## Western Australia
 
-Emergency WA was listing 45 incidents, none at a warning level.
+Emergency WA was listing 33 incidents, none at a warning level.
 
 | Incident | Alert level | Status | Size |
 | --- | --- | --- | --- |
+| Gnangara (City Of Wanneroo) | - | On scene | - |
+| Pinjar (City Of Wanneroo) | - | Monitoring | - |
+| Qualeup (Shire Of Kojonup) | - | Monitoring | - |
 | Maitland (City Of Karratha) | - | Monitoring | - |
-| Nannup (Shire Of Nannup) | - | Monitoring | - |
 | Lake Carnegie (Shire Of Wiluna) | - | Monitoring | - |
 | Gingerah (Shire Of Broome) | - | Monitoring | - |
-| Miling (Shire Of Moora) | - | Monitoring | - |
 | Badgingarra (Shire Of Dandaragan) | - | Monitoring | - |
 | Cheynes (City Of Albany) | - | Monitoring | - |
-| Frankland River (Shire Of Cranbrook) | - | Monitoring | - |
 
 The largest listed incidents are shown. Source: [Emergency WA](https://www.emergency.wa.gov.au/).
 
 ## Australian Capital Territory
 
 ACT Emergency Services Agency was not listing any bushfire or grass fire incidents.
+
+## Satellite hotspots
+
+Satellites recorded **14,597 fire hotspot detections** across Australia in the 24 hours before this update. Hotspots are heat detections, not confirmed bushfires. One fire is usually detected many times, and the count includes planned burns and other heat sources. They are the only data shown here for states without an incident feed.
+
+| State or territory | Hotspots in 24 hours |
+| --- | --- |
+| New South Wales | 2,149 |
+| Queensland | 735 |
+| Victoria | 95 |
+| Western Australia | 897 |
+| South Australia | 10,348 |
+| Tasmania | 9 |
+| Northern Territory | 364 |
+
+Source: [Digital Earth Australia Hotspots](https://hotspots.dea.ga.gov.au/), Geoscience Australia. Hotspot data is not real time and must not be used for safety decisions.
 
 ## Other states and territories
 
