@@ -1,15 +1,15 @@
 ---
 title: "Bushfire update: week of 28 December 2026"
-description: "Current bushfires across Australia as at 31 December 2026: 79 incidents listed by state fire services, with 0 at Emergency Warning and 0 at Watch and Act."
+description: "Current bushfires across Australia as at 1 January 2027: 81 incidents listed by state fire services, with 0 at Emergency Warning and 0 at Watch and Act."
 date: 2026-12-28
-updated: 2026-12-31T12:12:22.946Z
+updated: 2027-01-01T09:40:20.760Z
 category: "Bushfire updates"
 draft: false
 ---
 
-As at Thursday 31 December 2026 at 11:12 pm AEDT, state fire services were listing **79 bushfire and grass fire incidents** across New South Wales, Queensland, Victoria, Western Australia and Australian Capital Territory.
+As at Friday 1 January 2027 at 8:40 pm AEDT, state fire services were listing **81 bushfire and grass fire incidents** across New South Wales, Queensland, Victoria, Western Australia and Australian Capital Territory.
 
-Of those, **0** were at Emergency Warning, **0** at Watch and Act and **27** at Advice.
+Of those, **0** were at Emergency Warning, **0** at Watch and Act and **21** at Advice.
 
 > This is an automated summary of public fire service data and can be out of date within minutes. It is not a warning service. In an emergency call Triple Zero (000), and always check your state fire service for current warnings.
 
@@ -17,48 +17,54 @@ See the [live current bushfires page](/bushfires/) for the latest list.
 
 ## New South Wales
 
-NSW Rural Fire Service was listing 28 incidents, including 25 at Advice.
+NSW Rural Fire Service was listing 23 incidents, including 21 at Advice.
 
 | Incident | Alert level | Status | Size |
 | --- | --- | --- | --- |
-| Cedar Cr, Forbes (Forbes) | Advice | Under control | - |
-| Waterloo Rd, Greenacre (Canterbury-Bankstown) | Advice | Under control | - |
-| Sliprails Rd, Tanglewood (Tweed) | Advice | Being controlled | - |
-| Dolomite Rd, Dungeree (Mid-Western) | Advice | Under control | 356 ha |
-| Burrowell Creek (Singleton) | Advice | Under control | 7 ha |
 | Lilavale (Singleton) | Advice | Under control | 73 ha |
-| Pebbly Trl, Barcoongere (Coffs Harbour) | Advice | Being controlled | 20 ha |
+| Bakers Creek Rd, Bakers Creek (Uralla) | Advice | Being controlled | 40 ha |
+| Timor Creek Rd, Timor (Upper Hunter) | Advice | Under control | 1 ha |
+| Sliprails Rd, Tanglewood (Tweed) | Advice | Being controlled | - |
+| Pebbly Trl, Barcoongere (Coffs Harbour) | Advice | Under control | 20 ha |
 | Ironbark Ridge (Dubbo Regional) | Advice | Under control | 2,105 ha |
+| Udora Rd, Tenandra (Warren) | Advice | Under control | 3 ha |
+| Presses Rd, Ardglen (Liverpool Plains) | Advice | Under control | 54 ha |
 
 Incidents at a warning level are shown. Source: [NSW Rural Fire Service](https://www.rfs.nsw.gov.au/fire-information/fires-near-me).
 
 ## Queensland
 
-Queensland Fire Department was listing 15 incidents, none at a warning level.
+Queensland Fire Department was listing 17 incidents, none at a warning level.
 
 | Incident | Alert level | Status | Size |
 | --- | --- | --- | --- |
+| CLONCURRY | - | Smoke may affect the area | - |
+| GUNPOWDER | - | Smoke may affect the area | - |
+| PENTLAND | - | Smoke may affect the area | - |
+| Information - | - | Smoke may affect the area | - |
+| WOMALILLA | - | Smoke may affect the area | - |
 | LAWN HILL | - | Smoke may affect the area | - |
-| RAGLAN | - | Smoke may affect the area | - |
-| CANOONA | - | Smoke may affect the area | - |
 | BARRINGHA | - | Smoke may affect the area | - |
 | BARCALDINE | - | Smoke may affect the area | - |
-| ALPHA | - | Smoke may affect the area | - |
-| GRANITE VALE | - | Smoke may affect the area | - |
-| ARAMAC | - | Smoke may affect the area | - |
 
 The largest listed incidents are shown. Source: [Queensland Fire Department](https://www.fire.qld.gov.au/Current-Incidents).
 
 ## Victoria
 
-VicEmergency was listing 7 incidents, including 2 at Advice.
+VicEmergency was listing 12 incidents, none at a warning level.
 
 | Incident | Alert level | Status | Size |
 | --- | --- | --- | --- |
-| Advice | Advice | Minor | - |
-| Advice | Advice | Minor | - |
+| Enfield - Grubbed Rd | - | Under Control | 2,076 ha |
+| Benambra - Misery Spur | - | Under Control | 5.97 ha |
+| Delatite Arm Reserve - Plantation Road | - | Safe | 0.1 ha |
+| Cape Nelson - Devils Kitchen Road | - | Under Control | 0.02 ha |
+| Red Cliffs - Echo Point | - | Contained | 0.01 ha |
+| Ferntree Gully Rd | - | Safe | - |
+| Devon North | - | Safe | - |
+| Colac | - | Safe | - |
 
-Incidents at a warning level are shown. Source: [VicEmergency](https://emergency.vic.gov.au/respond/).
+The largest listed incidents are shown. Source: [VicEmergency](https://emergency.vic.gov.au/respond/).
 
 ## Western Australia
 
@@ -66,14 +72,14 @@ Emergency WA was listing 29 incidents, none at a warning level.
 
 | Incident | Alert level | Status | Size |
 | --- | --- | --- | --- |
-| Wiluna (Shire Of Wiluna) | - | Responding | - |
+| Whitby (Shire Of Serpentine-Jarrahdale) | - | Responding | - |
+| Kenwick (City Of Gosnells) | - | Monitoring | - |
+| Hill River (Shire Of Dandaragan) | - | On scene | - |
 | Harvey (Shire Of Harvey) | - | Monitoring | - |
-| Cardup (Shire Of Serpentine-Jarrahdale) | - | On scene | - |
-| Boodarie (Town Of Port Hedland) | - | Monitoring | - |
-| Halls Creek (Shire Of Halls Creek) | - | On scene | - |
-| Boodarie (Town Of Port Hedland) | - | Monitoring | - |
-| Nannup (Shire Of Nannup) | - | On scene | - |
-| Pippingarra (Town Of Port Hedland) | - | On scene | - |
+| Yornup (Shire Of Bridgetown-Greenbushes) | - | On scene | - |
+| Gingerah (Shire Of Broome) | - | Monitoring | - |
+| Leschenault (Shire Of Harvey) | - | Monitoring | - |
+| Jelcobine (Shire Of Brookton) | - | On scene | - |
 
 The largest listed incidents are shown. Source: [Emergency WA](https://www.emergency.wa.gov.au/).
 
@@ -83,16 +89,17 @@ ACT Emergency Services Agency was not listing any bushfire or grass fire inciden
 
 ## Satellite hotspots
 
-Satellites recorded **8,656 fire hotspot detections** across Australia in the 24 hours before this update. Hotspots are heat detections, not confirmed bushfires. One fire is usually detected many times, and the count includes planned burns and other heat sources. They are the only data shown here for states without an incident feed.
+Satellites recorded **22,314 fire hotspot detections** across Australia in the 24 hours before this update. Hotspots are heat detections, not confirmed bushfires. One fire is usually detected many times, and the count includes planned burns and other heat sources. They are the only data shown here for states without an incident feed.
 
 | State or territory | Hotspots in 24 hours |
 | --- | --- |
-| New South Wales | 76 |
-| Queensland | 1,113 |
-| Western Australia | 2,738 |
-| South Australia | 261 |
-| Tasmania | 6 |
-| Northern Territory | 4,462 |
+| New South Wales | 411 |
+| Queensland | 8,012 |
+| Victoria | 221 |
+| Western Australia | 4,649 |
+| South Australia | 86 |
+| Tasmania | 7 |
+| Northern Territory | 8,928 |
 
 Source: [Digital Earth Australia Hotspots](https://hotspots.dea.ga.gov.au/), Geoscience Australia. Hotspot data is not real time and must not be used for safety decisions.
 
